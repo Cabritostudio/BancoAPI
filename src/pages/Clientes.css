@@ -1,0 +1,360 @@
+
+.clientes-container {
+    width: 100%;
+    padding: 32px;
+    box-sizing: border-box;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+}
+
+.clientes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.clientes-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    color: #172554;
+}
+
+.clientes-header p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+.clientes-total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.clientes-total span {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.clientes-total strong {
+    font-size: 24px;
+    color: #1d4ed8;
+}
+
+/* Card principal */
+
+.clientes-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+/* Pesquisa */
+
+.clientes-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.clientes-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 480px;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: #fff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.clientes-search:focus-within {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.clientes-search svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: #94a3b8;
+    stroke-width: 2;
+}
+
+.clientes-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    color: #334155;
+    background: transparent;
+}
+
+.clientes-search input::placeholder {
+    color: #94a3b8;
+}
+
+.search-clear {
+    border: none;
+    background: none;
+    color: #64748b;
+    font-size: 21px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.search-clear:hover {
+    color: #dc2626;
+}
+
+.clientes-count {
+    color: #64748b;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* Tabela */
+
+.clientes-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.clientes-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.clientes-table thead {
+    background: #f8fafc;
+}
+
+.clientes-table th {
+    padding: 15px 24px;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.clientes-table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 13px;
+}
+
+.cliente-row {
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.cliente-row:hover {
+    background: #f1f5f9;
+}
+
+.cliente-row:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: -2px;
+}
+
+.cliente-row:last-child td {
+    border-bottom: none;
+}
+
+.cliente-documento {
+    color: #64748b;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.cliente-nome {
+    display: block;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.cliente-nome-legal {
+    display: block;
+    color: #94a3b8;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.cliente-contas {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 26px;
+    padding: 0 8px;
+    border-radius: 6px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.cliente-action {
+    text-align: right;
+    color: #94a3b8;
+    font-size: 22px !important;
+}
+
+/* Estado sem resultados */
+
+.clientes-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 16px;
+    text-align: center;
+}
+
+.empty-icon {
+    font-size: 32px;
+    color: #94a3b8;
+    margin-bottom: 12px;
+}
+
+.clientes-empty strong {
+    color: #334155;
+    font-size: 14px;
+}
+
+.clientes-empty p {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 8px 0 16px;
+}
+
+.clientes-empty button {
+    background: none;
+    border: none;
+    color: #2563eb;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Paginação */
+
+.clientes-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 24px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.clientes-pagination > span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.clientes-pagination strong {
+    color: #334155;
+}
+
+.pagination-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pagination-controls button {
+    padding: 8px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.pagination-controls button:hover:not(:disabled) {
+    background: #eff6ff;
+    border-color: #93c5fd;
+    color: #1d4ed8;
+}
+
+.pagination-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.pagination-page {
+    color: #1e293b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.pagination-page span {
+    color: #94a3b8;
+    font-weight: 400;
+}
+
+/* Responsividade */
+
+@media (max-width: 700px) {
+    .clientes-container {
+        padding: 16px;
+    }
+
+    .clientes-header {
+        align-items: flex-start;
+    }
+
+    .clientes-header h1 {
+        font-size: 23px;
+    }
+
+    .clientes-total {
+        display: none;
+    }
+
+    .clientes-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .clientes-search {
+        max-width: none;
+        box-sizing: border-box;
+    }
+
+    .clientes-count {
+        text-align: right;
+    }
+
+    .clientes-pagination {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pagination-controls {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .clientes-table th,
+    .clientes-table td {
+        padding: 14px 16px;
+    }
+}
