@@ -1,24 +1,13 @@
+html, body, #root {
+    min-height: 100%;
+}
 
-:root {
-    /* Cores principais */
-    --cor-principal: #2864ad;
-    --cor-principal-hover: #1f528f;
+body {
+    margin: 0;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
 
-    /* Cores de texto */
-    --cor-texto: #1e293b;
-    --cor-texto-secundario: #64748b;
-    --cor-texto-claro: #94a3b8;
-
-    /* Fundos */
-    --cor-fundo: #f8fafc;
-    --cor-branco: #ffffff;
-    --cor-fundo-secundario: #f1f5f9;
-
-    /* Bordas */
-    --cor-borda: #e2e8f0;
-    --cor-borda-input: #dce3eb;
-
-    /* Outros */
-    --borda-radius: 8px;
-    --sombra-card: 0 2px 8px rgba(15, 23, 42, 0.04);
+#root {
+    min-height: 100vh;
 }

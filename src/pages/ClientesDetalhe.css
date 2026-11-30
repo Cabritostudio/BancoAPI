@@ -1,7 +1,7 @@
 
 .cliente-detail-container {
     width: 100%;
-    min-height: 100%;
+    min-height: 100vh;
     padding: 32px;
     background: #F8FAFC;
     color: #1E293B;

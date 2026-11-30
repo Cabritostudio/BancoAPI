@@ -2,6 +2,7 @@ import React from "react"
 import ReactDOM from "react-dom/client"
 import App from "./App"
 import { load_database } from "./database/database.ts"
+import "./index.css"
 
 async function main() {
     try{
