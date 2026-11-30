@@ -55,7 +55,7 @@
     align-items: center;
     gap: 7px;
     padding: 8px 14px;
-    background:#f0f0f0;
+    background: #f0f0f0;
     color: var(--cor-principal);
     border: none;
     border-radius: 6px;
@@ -64,12 +64,11 @@
     cursor: pointer;
 }
 
-
 /* Card principal */
 
 .clientes-card {
     background: #ffffff;
-    border: 1px solid #e2e8f0;
+    border: 2px solid #cbd5e1;
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
@@ -83,7 +82,7 @@
     justify-content: space-between;
     gap: 16px;
     padding: 20px 24px;
-    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 2px solid #cbd5e1;
 }
 
 .clientes-search {
@@ -93,7 +92,7 @@
     width: 100%;
     max-width: 480px;
     padding: 10px 12px;
-    border: 1px solid #cbd5e1;
+    border: 2px solid #94a3b8;
     border-radius: 7px;
     background: #fff;
     transition: border-color 0.2s, box-shadow 0.2s;
@@ -159,7 +158,7 @@
 }
 
 .clientes-table thead {
-    background: #f8fafc;
+    background: #c3c6c9;
 }
 
 .clientes-table th {
@@ -169,13 +168,13 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 3px solid #cbd5e1;
     white-space: nowrap;
 }
 
 .clientes-table td {
     padding: 16px 24px;
-    border-bottom: 1px solid #f1f5f9;
+    border-bottom: 2px solid #cbd5e1;
     font-size: 13px;
 }
 
@@ -280,7 +279,7 @@
     justify-content: space-between;
     gap: 16px;
     padding: 18px 24px;
-    border-top: 1px solid #e2e8f0;
+    border-top: 2px solid #cbd5e1;
 }
 
 .clientes-pagination > span {
@@ -300,7 +299,7 @@
 
 .pagination-controls button {
     padding: 8px 13px;
-    border: 1px solid #cbd5e1;
+    border: 2px solid #94a3b8;
     border-radius: 6px;
     background: #ffffff;
     color: #334155;
@@ -311,7 +310,7 @@
 
 .pagination-controls button:hover:not(:disabled) {
     background: #eff6ff;
-    border-color: #93c5fd;
+    border-color: #64748b;
     color: #1d4ed8;
 }
 

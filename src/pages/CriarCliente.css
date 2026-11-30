@@ -21,11 +21,11 @@
     margin: 0;
     font-size: 26px;
     font-weight: 650;
-    color: #1e293b;
+    color: #172554;
 }
 
 .criar-cliente-header p {
-    color: #7b8794;
+    color: #526174;
     margin: 7px 0 0;
     font-size: 14px;
 }
@@ -33,19 +33,19 @@
 .criar-cliente-voltar {
     padding: 10px 17px;
     background: #ffffff;
-    border: 1px solid #dce3eb;
+    border: 2px solid #94a3b8;
     border-radius: 8px;
-    color: #475569;
+    color: #334155;
     font-size: 13px;
-    font-weight: 500;
+    font-weight: 600;
     cursor: pointer;
     transition: 0.2s ease;
 }
 
 .criar-cliente-voltar:hover {
-    background: #f1f5f9;
-    border-color: #b8c5d3;
-    color: #1e293b;
+    background: #eaf1f9;
+    border-color: #64748b;
+    color: #172554;
 }
 
 /* Cartão do formulário */
@@ -53,9 +53,9 @@
 .criar-cliente-card {
     padding: 32px;
     border-radius: 12px;
-    border: 1px solid #e2e8f0;
+    border: 2px solid #cbd5e1;
     background: #ffffff;
-    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.07);
 }
 
 /* Seções */
@@ -71,10 +71,10 @@
 .form-section h2 {
     margin: 0 0 22px;
     padding-bottom: 14px;
-    border-bottom: 1px solid #e9edf2;
+    border-bottom: 2px solid #cbd5e1;
     font-size: 16px;
-    font-weight: 600;
-    color: #334155;
+    font-weight: 700;
+    color: #263b59;
 }
 
 /* Organização dos campos */
@@ -93,8 +93,8 @@
 
 .form-group label {
     font-size: 13px;
-    font-weight: 600;
-    color: #526174;
+    font-weight: 700;
+    color: #334155;
 }
 
 /* Inputs e selects */
@@ -104,36 +104,37 @@
     width: 100%;
     box-sizing: border-box;
     padding: 12px 14px;
-    background: #f8fafc;
-    border: 1px solid #dce3eb;
+    background: #f1f5f9;
+    border: 2px solid #aab7c7;
     border-radius: 7px;
-    color: #263445;
+    color: #1e293b;
     outline: none;
     font-size: 14px;
     transition: 0.2s ease;
 }
 
 .form-group input::placeholder {
-    color: #a0aab7;
+    color: #64748b;
 }
 
 .form-group input:hover,
 .form-group select:hover {
-    border-color: #b8c5d3;
+    border-color: #64748b;
     background: #ffffff;
 }
 
 .form-group input:focus,
 .form-group select:focus {
     background: #ffffff;
-    border-color: #3975c6;
-    box-shadow: 0 0 0 3px rgba(57, 117, 198, 0.10);
+    border-color: #2864ad;
+    box-shadow: 0 0 0 3px rgba(40, 100, 173, 0.16);
 }
 
 .form-group input:disabled,
 .form-group select:disabled {
-    background: #f1f5f9;
-    color: #94a3b8;
+    background: #e2e8f0;
+    border-color: #cbd5e1;
+    color: #64748b;
     cursor: not-allowed;
 }
 
@@ -145,7 +146,7 @@
     align-items: center;
     gap: 12px;
     padding-top: 24px;
-    border-top: 1px solid #e9edf2;
+    border-top: 2px solid #cbd5e1;
 }
 
 .form-footer button {
@@ -153,24 +154,25 @@
     border-radius: 7px;
     cursor: pointer;
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 700;
     transition: 0.2s ease;
 }
 
 .form-cancelar {
     background: #ffffff;
-    border: 1px solid #dce3eb;
-    color: #526174;
+    border: 2px solid #94a3b8;
+    color: #334155;
 }
 
 .form-cancelar:hover {
-    background: #f1f5f9;
-    color: #263445;
+    background: #e2e8f0;
+    border-color: #64748b;
+    color: #172554;
 }
 
 .form-salvar {
     background: #2864ad;
-    border: 1px solid #2864ad;
+    border: 2px solid #2864ad;
     color: #ffffff;
 }
 
