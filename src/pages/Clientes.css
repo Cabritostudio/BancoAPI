@@ -22,7 +22,7 @@
 }
 
 .clientes-header p {
-    color: var(--main_color);
+    color: var(--cor-principal);
     font-size: 14px;
     margin: 0;
 }
@@ -36,7 +36,7 @@
 
 .clientes-total span {
     font-size: 12px;
-    color: var(--main_color);
+    color: var(--cor-principal);
 }
 
 .clientes-total strong {
@@ -56,7 +56,7 @@
     gap: 7px;
     padding: 8px 14px;
     background:#f0f0f0;
-    color: var(--main_color);
+    color: var(--cor-principal);
     border: none;
     border-radius: 6px;
     font-size: 13px;
@@ -129,7 +129,7 @@
 .search-clear {
     border: none;
     background: none;
-    color: var(--main_color);
+    color: var(--cor-principal);
     font-size: 15px;
     cursor: pointer;
     line-height: 1;
@@ -140,7 +140,7 @@
 }
 
 .clientes-count {
-    color: var(--main_color);
+    color: var(--cor-principal);
     font-size: 13px;
     white-space: nowrap;
 }
@@ -164,7 +164,7 @@
 
 .clientes-table th {
     padding: 15px 24px;
-    color: var(--main_color);
+    color: var(--cor-principal);
     font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
@@ -198,7 +198,7 @@
 }
 
 .cliente-documento {
-    color: var(--main_color);
+    color: var(--cor-principal);
     font-family: monospace;
     font-size: 13px;
 }
@@ -284,7 +284,7 @@
 }
 
 .clientes-pagination > span {
-    color: var(--main_color);
+    color: var(--cor-principal);
     font-size: 12px;
 }
 
