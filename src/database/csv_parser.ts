@@ -1,12 +1,9 @@
 
 import Papa from "papaparse"
 
-// Download e filtragem dos arquivos do banco
-// Filtramos as colunas e linhas vazias
-
 const BASE_URL = "https://docs.google.com/spreadsheets/d/1LkyaeCgiyaIN1IxXnbZQPmVMIcht3PIxMDUXHsvczK0/gviz/tq?tqx=out:csv&sheet="
 
-export async function csv_parser(arquivo: string) {
+export async function csv_parser<T>(arquivo: string): Promise<T[]> {
 
     const response = await fetch(`${BASE_URL}${arquivo}`)
 
@@ -21,11 +18,13 @@ export async function csv_parser(arquivo: string) {
         skipEmptyLines: true
     })
 
-    return resultado.data.map(linha =>
+    const dados = resultado.data.map(linha =>
         Object.fromEntries(
             Object.entries(linha).filter(([coluna]) =>
                 resultado.data.some(registro => registro[coluna]?.trim() !== "")
             )
         )
     )
+
+    return dados as T[]
 }
