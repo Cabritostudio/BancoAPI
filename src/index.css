@@ -1,3 +1,7 @@
+:root {
+    --main_color: #b4b0b0ff;
+}
+
 html, body, #root {
     min-height: 100%;
 }
