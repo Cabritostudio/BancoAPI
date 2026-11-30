@@ -1,0 +1,212 @@
+
+.cliente-detail-container {
+    width: 100%;
+    min-height: 100%;
+    padding: 32px;
+    background: #F8FAFC;
+    color: #1E293B;
+    box-sizing: border-box;
+}
+
+/* Cabeçalho */
+
+.cliente-detail-header {
+    margin-bottom: 28px;
+}
+
+.cliente-detail-voltar {
+    border: none;
+    background: transparent;
+    color: #2864AD;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.cliente-detail-voltar:hover {
+    color: #1A4B8C;
+}
+
+.cliente-detail-titulo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.cliente-detail-avatar {
+    width: 58px;
+    height: 58px;
+    border-radius: 14px;
+    background: #E7F0FC;
+    color: #2864AD;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.cliente-detail-titulo h1 {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 700;
+    color: #1E293B;
+}
+
+.cliente-detail-titulo p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #64748B;
+}
+
+/* Cartões */
+
+.cliente-detail-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(15, 23, 42, 0.03);
+}
+
+.cliente-detail-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.cliente-detail-card-header h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    color: #1E293B;
+}
+
+.cliente-detail-card-header span {
+    background: #F1F5F9;
+    color: #526174;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Informações */
+
+.cliente-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px 20px;
+}
+
+.cliente-detail-item {
+    min-width: 0;
+}
+
+.cliente-detail-item label {
+    display: block;
+    margin-bottom: 7px;
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.cliente-detail-item p {
+    margin: 0;
+    color: #1E293B;
+    font-size: 14px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+.cliente-detail-item .cliente-detail-valor {
+    color: #2864AD;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Contas */
+
+.cliente-detail-contas {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cliente-detail-conta {
+    padding: 20px;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    background: #FAFCFF;
+}
+
+.cliente-detail-conta-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.cliente-detail-conta-header h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1E293B;
+}
+
+.cliente-detail-conta-header span {
+    background: #E7F0FC;
+    color: #2864AD;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.cliente-detail-vazio {
+    margin: 0;
+    padding: 12px 0;
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* Responsividade */
+
+@media (max-width: 850px) {
+    .cliente-detail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .cliente-detail-container {
+        padding: 20px 14px;
+    }
+
+    .cliente-detail-card {
+        padding: 18px;
+    }
+
+    .cliente-detail-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cliente-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .cliente-detail-titulo h1 {
+        font-size: 20px;
+    }
+}

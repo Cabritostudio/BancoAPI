@@ -4,7 +4,7 @@ import App from "./App"
 import { load_database } from "./database/database.ts"
 
 async function main() {
-    try {
+    try{
         const database = await load_database()
 
         ReactDOM.createRoot(document.getElementById("root")!).render(
@@ -12,7 +12,8 @@ async function main() {
                 <App database={database} />
             </React.StrictMode>
         )
-    } catch (error) {
+    } 
+    catch (error) {
         console.error("Erro ao carregar database:", error)
     }
 }

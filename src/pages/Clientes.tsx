@@ -14,6 +14,7 @@ const CLIENTES_POR_PAGINA = 10
 export default function Clientes({ db, setDepthPage, setClienteSelecionado }: Props) {
     //variavel da aba de pesquisa do cliente
     const [pesquisa, setPesquisa] = useState("")
+
     //em qual "pagina" estamos, 0->amostragem de clientes, 1->detalhamento do cliente, 2->cadastro de um novo cliente
     const [page, setPage] = useState(0)
 
@@ -24,7 +25,7 @@ export default function Clientes({ db, setDepthPage, setClienteSelecionado }: Pr
             const nomeSocial = cliente.nomeSocial ?? ""
             const documento = cliente.cpfCnpj ?? ""
 
-            return nome.includes(pesquisa) ||nomeSocial.includes(pesquisa) ||documento.includes(pesquisa)
+            return nome.toLowerCase().includes(pesquisa.toLowerCase()) ||nomeSocial.toLowerCase().includes(pesquisa.toLowerCase()) ||documento.includes(pesquisa)
         })
     }, [db.clientes, pesquisa])
 
@@ -49,41 +50,41 @@ export default function Clientes({ db, setDepthPage, setClienteSelecionado }: Pr
     return (
         <main className="clientes-container">
             <header className="clientes-header">
-                <div>
-                    <h1>Clientes</h1>
-                    <p>Consulte e gerencie os clientes cadastrados no sistema.</p>
+                <div className="clientes-header-title">
+                    <h1>Lista de Clientes</h1>
+
+                    <button
+                        className="clientes-create-button"
+                        onClick={() => setDepthPage(2)}
+                    >
+                        Adicionar um novo cliente
+                    </button>
                 </div>
 
                 <div className="clientes-total">
                     <span>Total de clientes</span>
-                    <strong>{clientes.length.toLocaleString("pt-BR")}</strong>
+                    <strong>{clientes.length}</strong>
                 </div>
             </header>
 
             <section className="clientes-card">
                 <div className="clientes-toolbar">
                     <div className="clientes-search">
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <circle cx="11" cy="11" r="7" />
-                            <path d="m16 16 4 4" />
-                        </svg>
-
                         <input
                             type="text"
-                            placeholder="Pesquisar por nome ou CPF/CNPJ..."
+                            placeholder="Pesquisar com CPF / CNPJ / Nome / Nome Social"
                             value={pesquisa}
-                            onChange={e => alterarPesquisa(e.target.value)}
+                            onChange={newText => alterarPesquisa(newText.target.value)}
                         />
 
-                        {pesquisa && (
-                            <button
-                                className="search-clear"
-                                onClick={limparPesquisa}
-                                aria-label="Limpar pesquisa"
-                            >
-                                ×
-                            </button>
-                        )}
+                        <button
+                            className="search-clear"
+                            onClick={limparPesquisa}
+                            aria-label="Limpar pesquisa"
+                        >
+                            x
+                        </button>
+                       
                     </div>
 
                     <span className="clientes-count">
@@ -104,20 +105,13 @@ export default function Clientes({ db, setDepthPage, setClienteSelecionado }: Pr
 
                         <tbody>
                             {clientesPagina.map(cliente => {
-                                const contas = db.clientes_contas[cliente.cpfCnpj]?.length ?? 0
+                                const contas = db.clientes_contas[cliente.cpfCnpj] ?? []
 
                                 return (
                                     <tr
                                         key={cliente.cpfCnpj}
                                         className="cliente-row"
-                                        tabIndex={0}
                                         onClick={() => selecionarCliente(cliente)}
-                                        onKeyDown={e => {
-                                            if (e.key === "Enter" || e.key === " ") {
-                                                e.preventDefault()
-                                                selecionarCliente(cliente)
-                                            }
-                                        }}
                                     >
                                         <td className="cliente-documento">
                                             {cliente.cpfCnpj}
@@ -137,7 +131,7 @@ export default function Clientes({ db, setDepthPage, setClienteSelecionado }: Pr
 
                                         <td>
                                             <span className="cliente-contas">
-                                                {contas}
+                                                {contas.length}
                                             </span>
                                         </td>
 
@@ -150,11 +144,10 @@ export default function Clientes({ db, setDepthPage, setClienteSelecionado }: Pr
 
                             {clientes.length === 0 && (
                                 <tr>
-                                    <td colSpan={4}>
+                                    <td colSpan={3}>
                                         <div className="clientes-empty">
                                             <span className="empty-icon">⌕</span>
                                             <strong>Nenhum cliente encontrado</strong>
-                                            <p>Verifique a pesquisa ou tente outro termo.</p>
 
                                             {pesquisa && (
                                                 <button onClick={limparPesquisa}>
