@@ -1,22 +1,22 @@
-//download e filtragem dos arquivos do banco
-//filtramos as colunas e linhas vazias e conferimos no link quais data.csv possuem
 
 import Papa from "papaparse"
 
+// Download e filtragem dos arquivos do banco
+// Filtramos as colunas e linhas vazias
 
 const BASE_URL = "https://docs.google.com/spreadsheets/d/1LkyaeCgiyaIN1IxXnbZQPmVMIcht3PIxMDUXHsvczK0/gviz/tq?tqx=out:csv&sheet="
 
-export async function csv_parser(arquivo:string){
+export async function csv_parser(arquivo: string) {
 
     const response = await fetch(`${BASE_URL}${arquivo}`)
 
-     if (!response.ok) {
+    if (!response.ok) {
         throw new Error(`error: ${response.status}`)
     }
 
     const csv = await response.text()
 
-    const resultado = Papa.parse(csv, {
+    const resultado = Papa.parse<Record<string, string>>(csv, {
         header: true,
         skipEmptyLines: true
     })
@@ -28,5 +28,4 @@ export async function csv_parser(arquivo:string){
             )
         )
     )
-
 }
